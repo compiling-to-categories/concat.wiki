@@ -14,7 +14,7 @@ The milestones marking our progress toward our goal include:
 
 1. Solving the constrained categories problem, so as to make the GHC type checker happy.
 1. Defining appropriately constrained _Cartesian Closed Category_ (CCC) instances for all desired compilation targets.
-1. Develop a plug-in, which allows GHC to target any one of our defined CCC instances, by making use of the equivalency between lambda abstractions and CCCs.
+1. Develop a plug-in that allows GHC to target any one of our defined CCC instances, by making use of the equivalency between lambda abstractions and CCCs.
 
 ## Possibilities
 

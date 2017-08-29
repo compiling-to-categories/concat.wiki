@@ -1,5 +1,7 @@
 Welcome to the _concat_ wiki!
 
+[*Compiling to categories*]: http://conal.net/papers/compiling-to-categories "paper submitted to ICFP (2017)"
+
 ## Goal
 
 Our goal is to be able to capture the design of things, other than computer programs, in [Haskell](https://wiki.haskell.org/Haskell).
@@ -7,6 +9,7 @@ Our goal is to be able to capture the design of things, other than computer prog
 ## Strategy
 
 Our strategy involves altering the behavior of the [GHC Haskell compiler](https://wiki.haskell.org/GHC), such that it broadens its notion of _compilation target_ to include any appropriately constrained category, not just _Functions_.
+See [*Compiling to categories*], and follow the links there.
 
 ## Roadmap
 

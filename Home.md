@@ -1,4 +1,4 @@
-# Welcome to the _concat_ wiki!
+Welcome to the _concat_ wiki!
 
 ## Goal
 
